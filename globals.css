@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --gray-500: #242529;
+  --gray-400: #1A1B1F;
+  --gray-700: #696969;
+}
+
+
+@font-face {
+  font-family: "exo";
+  src: url("/assets/fonts/Exo2-VariableFont_wght.ttf") format("ttf"),
+       url("/assets/fonts/Exo2-Italic-VariableFont_wght.ttf") format("ttf");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+  
+  }
+}
+
+body {
+   font-family: "exo", sans-serif;
+}
+
+.bg-gray-500 {
+  background-color: var(--gray-500);
+}
+
+.bg-gray-400 {
+  background-color: var(--gray-400);
+}
+
+.bg-gray-700 {
+  background-color: var(--gray-700);
+}
+
+.gradient-text{
+  background: linear-gradient(45deg, #8A2BE2, #FFD700, #FF69B4, #00FFFF);
+  background-size: 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientMove 4s infinite ease-in-out;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0%;
+  }
+  50% {
+    background-position: 100%;
+  }
+  100% {
+    background-position: 0%;
+  }
+}

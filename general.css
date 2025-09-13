@@ -1,0 +1,72 @@
+:root {
+ --gold: #FFD700;   
+ --plum: oklch(55.8% 0.288 302.321);
+}
+
+.bg-gold {
+    background-color: var(--gold);
+}
+
+.bg-plum {
+    background-color: var(--plum);
+}
+
+.border-gold{
+    border-color: var(--gold);
+}
+
+
+.text-gold {
+    color: var(--gold);
+}
+
+.text-plum {
+    color: var(--plum);
+}
+
+.product-info-formatter * {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+
+.product-info-formatter p, .product-info-formatter font, .product-info-formatter span {
+  font-size: 16px !important;
+  color: white;
+}
+
+
+/* Scrollbar dla WebKit (Chrome, Safari) */
+.products-scrollbar::-webkit-scrollbar {
+  height: 8px; /* wysokość paska */
+}
+.products-scrollbar::-webkit-scrollbar-track {
+  background: #1a1a1a; /* ciemne tło tracka, trochę jaśniejsze od gray-950 */
+  border-radius: 4px;
+}
+.products-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #FFD700; /* złoty */
+  border-radius: 4px;
+}
+.products-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: #e6c200; /* ciemniejszy złoty na hover */
+}
+
+/* Scrollbar dla Firefox */
+.products-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #FFD700 #999999;
+}
+
+@keyframes textGoldFade {
+  0% {
+    color: #9ca3af; /* szary (Tailwind text-gray-400) */
+  }
+  33% {
+    color: #d4af37; /* złoty */
+  }
+  66% {
+    color: #ffffff; /* biały */
+  }
+  100% {
+    color: #9ca3af; /* szary (Tailwind text-gray-400) */
+  }
+}
