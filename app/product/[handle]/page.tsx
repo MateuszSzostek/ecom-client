@@ -4,44 +4,8 @@ import {
   getAllProductHandles,
   getProductDisplayByHandle,
 } from "../../../lib/api/products";
-import ProductPreview from "@/components/ProductView";
+import ProductPreview from "@/components/ProductView/ProductView";
 import { Product as ProductType, PROVIDER } from "@/types";
-
-export const MOCK_PRODUCT: ProductType = {
-  id: "dev-1",
-  name: "Example Product",
-  description:
-    "This is a full description of the example product used for development.",
-  shortDescription: "Example product subtitle",
-  provider: PROVIDER.IKONKA,
-  nettPrice: "99.99",
-  providerNettoPrice: 80,
-  margin: "20%",
-  vat: 23,
-  netProfit: 19.99,
-  suggesterDetailPrice: 120,
-  code: "EX1234",
-  tooBigForParcelLocker: false,
-  deliveryTime: "2-3 days",
-  nextDelivery: "2025-09-05",
-  length: "20cm",
-  height: "10cm",
-  weight: "0.5kg",
-  amountInBox: 1,
-  state: 1,
-  linkToInstruction: "https://example.com/instruction.pdf",
-  linkToPictures: "https://example.com/pictures",
-  volume: "0.01m3",
-  categories: ["Electronics", "Gadgets"],
-  tags: ["example", "dev", "mock"],
-  pictures: [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Xiaomi_logo.svg/1024px-Xiaomi_logo.svg.png",
-  ],
-  pendingUpdates: [],
-  priceChanged: false,
-  categoryMissing: false,
-  price: 99.99,
-};
 
 export async function generateStaticParams() {
   //  if (process.env.NODE_ENV === "development") {

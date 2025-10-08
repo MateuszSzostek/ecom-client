@@ -1,13 +1,16 @@
 export const dynamic = "force-static";
 
 import { getProductDisplayByTags } from "@/lib/api/products";
-import PromoBannerNew from "../components/NEW/PromoBannerNew";
-import ProductsTinyListTemplate from "../components/NEW/products-tiny-list/templates";
-import TinyBanner from "../components/TinyBanner";
-import banner1 from "@/public/assets/images/raster/banner-1.png";
-import banner2 from "@/public/assets/images/raster/banner-2.png";
-import banner3 from "@/public/assets/images/raster/banner-3.png";
-import banner4 from "@/public/assets/images/raster/banner-4.png";
+import Sidebar from "@/components/new-design/Sidebar";
+import Deals from "@/components/new-design/Deals";
+import Section from "@/components/new-design/Section";
+import HeroBanner from "@/components/new-design/HeroBanner";
+import SupplierQuote from "@/components/new-design/SupplierQuote";
+import Recommended from "@/components/new-design/Recommended";
+import Services from "@/components/new-design/Services";
+import { mapProductsToCards } from "@/components/new-design/utils";
+import bg1 from "@/public/assets/images/raster/123.jpg";
+import bg2 from "@/public/assets/images/raster/1234.jpg";
 
 export async function generateStaticParams() {
   if (process.env.NODE_ENV === "development") {
@@ -37,7 +40,35 @@ export default async function Home({}: ProductPageProps) {
 
   return (
     <>
-      <PromoBannerNew />
+      <div className="flex max-w-[1740px] mx-auto px-4 pt-4 gap-6">
+        <Sidebar />
+        <div className="flex-1 space-y-6">
+          <HeroBanner />
+        </div>
+      </div>
+      <div className="flex col max-w-[1740px] mx-auto px-4 pt-4 gap-6">
+        <div className="flex-1 space-y-6">
+          <Deals products={mapProductsToCards(salesProducts)} />
+          <Section
+            title="Home and outdoor"
+            sideTitle="Home and outdoor"
+            products={mapProductsToCards(summerProducts)}
+            bgImage={bg1}
+          />
+          <Section
+            sideTitle="Consumer electronics and gadgets"
+            title="Consumer electronics and gadgets"
+            products={mapProductsToCards(winterProducts)}
+            bgImage={bg2}
+          />
+          <SupplierQuote />
+          <Recommended products={mapProductsToCards(chrismastProducts)} />
+          <Services />
+        </div>
+      </div>
+
+      {/*
+<PromoBannerNew />
       <div className=" mt-2 text-white py-4   content-container">
         <h2 className="text-3xl font-bold mb-6 text-gray-700">Sales</h2>
         <ProductsTinyListTemplate products={salesProducts} />
@@ -66,6 +97,7 @@ export default async function Home({}: ProductPageProps) {
       <div className="mt-2 text-white  shadow-md content-container pl-0 pr-0">
         <TinyBanner banner={banner4} />
       </div>
+      */}
     </>
   );
 }

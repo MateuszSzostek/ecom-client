@@ -26,7 +26,7 @@ export default async function Nav() {
 
   return (
     <>
-      <div className="content-container mb-8">
+      <div className="content-container mb-8 ">
         <div style={{ borderBottom: "1px solid" }} className="border-gray-300">
           <div className=" flex-1 mx-auto w-full max-w-[1440px]">
             <div
@@ -45,10 +45,10 @@ export default async function Nav() {
                   </span>
                 </div>
 
-                <div className="flex-grow max-w-2xl w-full flex items-center gap-2">
+                <div className="flex-grow max-w-2xl w-full flex items-center gap-2 ">
                   <input
                     type="text"
-                    placeholder="Search products..."
+                    placeholder="Szukaj produktow..."
                     className="w-full border border-gray-500 px-4 py-2 text-sm text-white placeholder-gray-400 focus:outline-none focus:border-[var(--gold)]"
                   />
                   <button className="bg-gold hover:brightness-110 text-gray-950 px-4 py-2  text-sm font-medium transition shadow-md">

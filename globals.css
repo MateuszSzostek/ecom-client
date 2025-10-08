@@ -1,5 +1,51 @@
 @import "tailwindcss";
 
+@tailwind utilities;
+
+@theme {
+  --color-white: #ffffff;
+
+  /* Pink */
+  --color-synth-pink-100: #ffd6f0;
+  --color-synth-pink-300: #ff85d7;
+  --color-synth-pink-500: #ff6ec7;
+  --color-synth-pink-700: #e60073;
+
+  /* Purple */
+  --color-synth-purple-100: #e9d8ff;
+  --color-synth-purple-300: #c084fc;
+  --color-synth-purple-500: #a855f7;
+  --color-synth-purple-700: #7a00ff;
+
+  /* Violet */
+  --color-synth-violet-100: #e0d4ff;
+  --color-synth-violet-500: #9333ea;
+  --color-synth-violet-700: #6d28d9;
+  --color-synth-violet-900: #2d0033;
+
+  /* Cyan */
+  --color-synth-cyan-100: #c9f6fc;
+  --color-synth-cyan-300: #67e8f9;
+  --color-synth-cyan-400: #22d3ee;
+  --color-synth-cyan-600: #0891b2;
+
+  /* Blue */
+  --color-synth-blue-100: #dbeafe;
+  --color-synth-blue-400: #60a5fa;
+  --color-synth-blue-600: #2563eb;
+  --color-synth-blue-800: #1b03a3;
+
+  /* Orange */
+  --color-synth-orange-100: #ffe6cc;
+  --color-synth-orange-400: #fb923c;
+  --color-synth-orange-500: #f97316;
+  --color-synth-orange-700: #c2410c;
+
+  /* Midnight */
+  --color-synth-midnight-700: #1e1b4b;
+  --color-synth-midnight-800: #0f172a;
+  --color-synth-midnight-900: #0d0221;
+}
 
 :root {
   --background: #ffffff;

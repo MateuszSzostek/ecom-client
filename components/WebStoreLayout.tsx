@@ -46,8 +46,8 @@ export default function WebStoreLayout() {
         <div className="flex-grow max-w-xl w-full flex items-center gap-2">
           <input
             type="text"
-            placeholder="Search products..."
-            className="flex-grow border border-gray-300 rounded-lg px-4 py-2 text-sm"
+            placeholder="Szukaj produktow..."
+            className="flex-grow border border-gray-300 px-4 py-2 text-sm"
           />
           <button className="bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2 rounded-lg text-sm">
             <Search size={16} className="inline-block" />

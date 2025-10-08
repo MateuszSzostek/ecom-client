@@ -2,7 +2,12 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
-    domains: ["upload.wikimedia.org", "www.ikonka.eu"], // add any external hostnames here
+    domains: [
+      "upload.wikimedia.org",
+      "www.ikonka.eu",
+      "via.placeholder.com",
+      "picsum.photos",
+    ], // add any external hostnames here
   },
 };
 

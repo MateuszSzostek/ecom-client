@@ -3,7 +3,7 @@ import React from "react";
 
 export default function CategoriesPopup() {
   return (
-    <div className="absolute left-0 top-0 z-50 w-[960px] p-6 bg-gray-800 shadow-xl border border-gray-700 rounded-lg grid grid-cols-5 gap-6 text-sm text-gray-300">
+    <div className="absolute left-0 top-0 z-50 w-[960px] p-6 bg-gray-800 shadow-xl border border-gray-700 grid grid-cols-5 gap-6 text-sm text-gray-300">
       {/* Kolumna 1 */}
       <div className="space-y-1">
         <h4 className="text-gold font-semibold">Elektronika</h4>

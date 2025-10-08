@@ -1,0 +1,8 @@
+import SignInForm from "@/components/SignInForm/SignInForm";
+import SignUpForm from "@/components/SignUpForm/SignUpForm";
+
+export const dynamic = "force-static";
+
+export default function SignUp() {
+  return <SignUpForm />;
+}
