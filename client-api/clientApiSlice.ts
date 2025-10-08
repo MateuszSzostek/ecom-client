@@ -138,7 +138,7 @@ export const clientApi = createApi({
         method: "POST",
         body: { email, password },
       }),
-      invalidatesTags: ["PersonalData"],
+      invalidatesTags: ["PersonalData", "Basket"],
       transformResponse: (response: SignInResponse) => response,
       transformErrorResponse: (response: ValidationErrorsResponse) =>
         response.data,

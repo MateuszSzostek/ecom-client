@@ -72,7 +72,11 @@ export default function AddressSelector({
       const point = event.detail;
       setSelectedInpostPaczkomat(point);
       setIsOpenPickupModal(false);
-      onChange(provider, point);
+
+      onChange(provider, {
+        deliveryMethod: "LOCKER",
+        lockerNumber: point?.name ?? null,
+      });
     };
 
     document.addEventListener("onpointselect", handleSelect);
@@ -108,7 +112,6 @@ export default function AddressSelector({
     return () => clearTimeout(timeout);
   }, [isOpenPickupModal, widgetKey]);
 
-  // 🔹 Aktualizuj deliveryMethod przy zmianie typu
   useEffect(() => {
     if (type === "PACZKOMAT") {
       setSelectedAddressId(null);
@@ -141,7 +144,6 @@ export default function AddressSelector({
       onChange(provider, null);
     }
   }, [type]);
-
   return (
     <>
       <div className="border border-gray-200 rounded-lg p-4 bg-gray-50 mb-6">
@@ -200,7 +202,11 @@ export default function AddressSelector({
                 const id = Number(e.target.value);
                 setSelectedAddressId(id);
                 const address = addresses.find((a) => a.id === id);
-                onChange(provider, address);
+
+                onChange(provider, {
+                  deliveryMethod: "HOME",
+                  addressId: address?.id ?? null,
+                });
               }}
               className="border border-gray-300 rounded px-3 py-2 w-full"
             >

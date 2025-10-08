@@ -91,17 +91,15 @@ export default function Basket() {
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
 
   const handleChangeAddress = (provider: string, data: any) => {
-    // jeśli użytkownik coś faktycznie wybrał — usuwamy komunikat błędu
+    console.warn("➡️ handleChangeAddress", provider, data);
     if (data?.deliveryMethod || data?.lockerNumber || data?.addressId) {
       setErrorMessage(null);
     }
 
-    console.warn(data);
-
     setShippingData((prev) => ({
       ...prev,
       [provider]: {
-        deliveryMethod: data?.deliveryMethod ?? DeliveryMethod.HOME, // jeśli nie podano, zostaje HOME
+        deliveryMethod: data?.deliveryMethod ?? DeliveryMethod.HOME,
         lockerNumber: data?.lockerNumber ?? null,
         addressId: data?.addressId ?? null,
       },
